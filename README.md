@@ -45,40 +45,7 @@ The build command used is:
 g++ -std=c++20 -O3 -march=native -flto -DNDEBUG -Iinclude -o <output> <source> src\*.cpp
 ```
 
-## Run the engine
-
-### 1) Basic board test
-
-```powershell
-.\bin\chess_main.exe
-```
-
-This runs `main.cpp`, which creates a `Board`, loads the starting position, and prints the board.
-
-### 2) Perft validation
-
-```powershell
-.\bin\perft_tests.exe
-```
-
-The test program is hard-coded to check the standard starting position at depths 1 through 5 and compares the results to known values:
-
-```text
-perft(1) = 20, expected 20
-perft(2) = 400, expected 400
-perft(3) = 8902, expected 8902
-perft(4) = 197281, expected 197281
-perft(5) = 4865609, expected 4865609
-```
-
-The source expects the following known-correct values:
-
-```cpp
-const long long expected[] = { 1, 20, 400, 8902, 197281, 4865609 };
-```
-
-
-### 3) Search benchmark
+### 1) Search benchmark
 
 ```powershell
 .\bin\search_test.exe
