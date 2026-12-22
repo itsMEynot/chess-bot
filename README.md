@@ -176,13 +176,3 @@ Bitboard-based implementation focused on efficient board representation and move
 
 Array-based implementation maintained as a separate engine for comparison and experimentation.
 
-
-## Disclaimer
-
-This README describes the expected build and validation flow from the repository contents and source files. If you encounter compiler or runtime issues on your machine, the first things to verify are:
-
-- `g++` is installed and on `PATH`
-- `build.ps1` is run from the repository root
-- the repository branch is `bitboard`
-- `tools/nnue.bin` exists if the UCI/search tools are expected to use NNUE evaluation
-- the backend/frontend app directories are present if you want to run the browser demo
